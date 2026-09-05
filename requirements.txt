@@ -1,0 +1,9 @@
+transformers[torch]
+datasets
+editdistance
+pandas
+tqdm
+torch
+numpy
+python-dotenv
+sentencepiece

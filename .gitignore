@@ -1,0 +1,13 @@
+.env
+Data/
+Neural Lematizer/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+mt5-lemmatizer/
+data_processed/
+*.tsv
+*.csv
+*.zip
+*.dic
+README copy.md
